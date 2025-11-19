@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       #me2{
+            background-color: greenyellow;
+            border-radius: 5px;
+             color: red;
+              border: none;
+              padding: 8px;
+        }
+        #me3{
+            background-color: aliceblue;
+            border-radius: 5px;
+            color: red;
+            border: none;
+            padding: 8px;
+            border: 3px solid black;}
+        #me4{
+            background-color: chartreuse;
+            border: none;
+            padding: 8px;
+            border-radius: 5px;
+
+            }
+        </style>
+</head>
+<body>
+ 
+    <button id="me2" onclick=" cartquantity=cartquantity +1;  document.querySelector('#cart-summary').innerText=`your cart has ${cartquantity} items`;" >Add to bag</button>
+
+
+    <button id="me3" onclick= "cartquantity=cartquantity-1; 
+    document.querySelector('#cart-summary').innerText=`your cart has ${cartquantity} items`;" >Move to whishlist </button>
+    
+    <button id="me4" onclick="cartquantity=cartquantity+2;    document.querySelector('#cart-summary').innerText=`your cart has ${cartquantity} items`;">Add 1+1 Sale item</button>
+    <h1 id="cart-summary"></h1>
+    <script>
+        let cartquantity=0;
+        document.querySelector('#cart-summary').innerText=`your cart has ${cartquantity} items`;
+    </script>
+
+    
+</body>
+</html>
